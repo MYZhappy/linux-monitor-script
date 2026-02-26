@@ -1,0 +1,9 @@
+/home/mmy/system_monitor.log{
+daily
+rotate 7
+compress
+missingok
+notifempty
+create 644 mmy mmy
+su mmy mmy
+}
